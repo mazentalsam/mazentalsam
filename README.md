@@ -45,7 +45,7 @@ founding software engineer · one qur'an verse or hadith a day, matched to what 
 
 - **pm accelerator**: tech lead for 2 of 4 pods (9 engineers) on homie.ai, an ai room-furnishing app
 - **vosyn**: software developer intern, built the database layer for a fastapi ingestion service
-- **projects**: [liber_rated](https://github.com/mazentalsam/liber_rated) · [weather-trend-forecasting](https://github.com/mazentalsam/weather-trend-forecasting) · [skypulse](https://github.com/mazentalsam/skypulse)
+- **projects**: [autofill](https://github.com/mazentalsam/csjobs-autofill) · [skypulse](https://github.com/mazentalsam/skypulse)
 
 ## stack
 
