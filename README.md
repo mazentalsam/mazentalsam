@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://mazentalsam.ca">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=e63946&center=true&vcenter=true&width=620&lines=incoming+software+engineering+intern+%40+td;founder+of+csjobs.ca;cs+%40+wilfrid+laurier+university" alt="incoming software engineering intern at td"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3000&pause=1000&color=e63946&center=true&vCenter=true&width=620&lines=incoming+software+engineering+intern+%40+td;founder+of+csjobs.ca;cs+%40+wilfrid+laurier+university" alt="incoming software engineering intern at td"/>
   </a>
 </p>
 
@@ -13,7 +13,6 @@
   <a href="mailto:mazentbusiness@gmail.com"><img src="https://img.shields.io/badge/email-555?style=flat-square&logo=gmail&logocolor=white"/></a>
 </p>
 
-> [!NOTE]
 > **software engineering intern at td** · starting january 2027, toronto<br>
 > recruiting for **summer / fall 2027** swe internships
 
