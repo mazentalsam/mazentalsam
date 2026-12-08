@@ -11,7 +11,9 @@ jobs:
       - uses: Platane/snk@v3
         with:
           github_user_name: mazentalsam
-          outputs: dist/github-snake-dark.svg?palette=github-dark&color_snake=e63946
+          outputs: |
+            dist/github-snake.svg?color_snake=e63946
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=e63946
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
