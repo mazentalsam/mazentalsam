@@ -19,7 +19,7 @@
 
 ## 🚀 [csjobs.ca](https://csjobs.ca): the job board for canadian cs students
 
-founder & full-stack engineer · built solo · **600+ active users** and paying subscribers
+founder & full-stack engineer · built solo · **800+ users** and paying subscribers
 
 - **40+ python scrapers** across 640+ career sites on 13 ats platforms, lifting recall from 74% to 83%
 - fixed intermittent **502s on 1 in 4 requests** by moving scraping out of the gunicorn worker
@@ -34,7 +34,7 @@ founder & full-stack engineer · built solo · **600+ active users** and paying 
 
 founding software engineer · one qur'an verse or hadith a day, matched to what you're going through
 
-- **600+ person waitlist** from pre-launch content that reached **1.5m+ views** and 3,000+ instagram followers
+- **1,000+ person waitlist** from pre-launch content that reached **1.5m+ views** and 3,000+ instagram followers
 - react / typescript app in **8 languages**, including rtl arabic and urdu
 - closed a cap-bypass race by enforcing free-tier limits in postgres with triggers and `select for update` locking
 - claude is constrained to a tool call over 12 pre-written themes, so it classifies but **never writes religious text**
